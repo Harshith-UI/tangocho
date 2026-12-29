@@ -144,7 +144,7 @@ export function authView(state) {
         <div class="auth-intro">
           <div class="eyebrow">Minna no Nihongo I & II · Lessons 1–50</div>
           <h1 class="h1">Tangochō</h1>
-          <p>1,522 words as flashcards. Your review pile follows you from phone to laptop.</p>
+          <p>1,808 words as flashcards. Your review pile follows you from phone to laptop.</p>
         </div>
         <form class="auth-form" data-form="auth" novalidate>
           <div class="tabs" role="tablist">
@@ -291,6 +291,10 @@ export function homeView(state, d) {
               <div class="row">
                 <div class="row-label"><span class="row-title">Shuffle</span><span class="row-sub">${s.shuffle ? 'Selected lessons are mixed together' : 'Cards follow the book order'}</span></div>
                 <button class="switch" role="switch" aria-checked="${s.shuffle}" data-action="toggle-setting" data-key="shuffle" aria-label="Shuffle"></button>
+              </div>
+              <div class="row">
+                <div class="row-label"><span class="row-title">Classroom &amp; conversation phrases</span><span class="row-sub">${s.phrases ? 'Included in the deck' : 'Hidden from the deck'}</span></div>
+                <button class="switch" role="switch" aria-checked="${s.phrases}" data-action="toggle-setting" data-key="phrases" aria-label="Include classroom and conversation phrases"></button>
               </div>
               <div class="row">
                 <div class="row-label"><span class="row-title">Front of card</span><span class="row-sub">${s.front === 'kanji' ? 'Kanji with its reading' : 'Kana only'}</span></div>

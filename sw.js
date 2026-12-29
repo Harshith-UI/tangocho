@@ -3,7 +3,7 @@
 // shows up right away) and served from the cache when offline. Fonts and the
 // Supabase library are cached as they are used. API calls are never cached.
 
-const CACHE = 'tangocho-v6';
+const CACHE = 'tangocho-v7';
 
 const SHELL = [
   './',
