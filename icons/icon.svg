@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="116" fill="#BF4B2B"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#FFF7F2" stroke-opacity="0.22" stroke-width="4"/>
+  <text x="256" y="268" text-anchor="middle" dominant-baseline="middle"
+        font-family="Klee One, Hiragino Maru Gothic ProN, Hiragino Sans, Yu Gothic, Noto Sans JP, sans-serif"
+        font-size="300" font-weight="600" fill="#FFF7F2">単</text>
+</svg>
