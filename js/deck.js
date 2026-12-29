@@ -35,14 +35,17 @@ export async function loadCards(indexUrl = './data/index.json') {
     }),
   );
   // Remember the book order (the files are already in lesson order).
-  return withoutExtras(mergeCards(parts.flat())).map((card, order) => ({ ...card, order }));
+  return mainWordsOnly(mergeCards(parts.flat())).map((card, order) => ({ ...card, order }));
 }
 
-// The books' extra lists (place names, people, other proper nouns) are left out
+// Classroom phrases (C), conversation words (conv) and the books' extra lists
+// (place names, people, other proper nouns) are left out
 // of the app. The data files still hold them: skip this step to bring them back.
-export function withoutExtras(cards) {
+const HIDDEN_SECTIONS = new Set(['C', 'conv', 'extra']);
+
+export function mainWordsOnly(cards) {
   return cards
-    .map((card) => ({ ...card, meanings: card.meanings.filter((m) => m.section !== 'extra') }))
+    .map((card) => ({ ...card, meanings: card.meanings.filter((m) => !HIDDEN_SECTIONS.has(m.section)) }))
     .filter((card) => card.meanings.length > 0);
 }
 
